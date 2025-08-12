@@ -1,0 +1,41 @@
+.carousel {
+  height: 90vh;
+  overflow: hidden;
+}
+
+.carousel-item {
+  height: 90vh;
+}
+
+.slide-content {
+  height: 100vh;
+  width: 100%;
+}
+
+.slide-image img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.slide-text-box {
+  background-color: rgba(0, 0, 0, 0.4); /* Optional: Add overlay */
+  color: #fff;
+  height: 100%;
+}
+
+.slide-title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.slide-text {
+  font-size: 1.25rem;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: red;      /* Set the color of the control background */
+  border-radius: 50%;         /* Optional: make it circular */
+  padding: 10px;              /* Optional: make it bigger */
+}
